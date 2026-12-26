@@ -1,0 +1,34 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <Platforms>x64</Platforms>
+    <PlatformTarget>x64</PlatformTarget>
+    <RuntimeIdentifiers>win-x64</RuntimeIdentifiers>
+    <AssemblyName>DualSenseScreenshot</AssemblyName>
+    <RootNamespace>DualSenseScreenshot</RootNamespace>
+    <ApplicationIcon>app.ico</ApplicationIcon>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <ApplicationVisualStyles>true</ApplicationVisualStyles>
+    <ApplicationUseCompatibleTextRendering>false</ApplicationUseCompatibleTextRendering>
+    <Version>1.0.0</Version>
+    <FileVersion>1.0.0.0</FileVersion>
+    <AssemblyVersion>1.0.0.0</AssemblyVersion>
+    <Product>DualSense Screenshot</Product>
+    <AssemblyTitle>DualSense Screenshot</AssemblyTitle>
+    <Description>Use Steam Screenshot API directly while disabling Steam Controller Input function with your DualSense controller.</Description>
+    <RepositoryUrl>https://github.com/WyvernCoder/dualsense-screenshot</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <DebugType>embedded</DebugType>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\DualSenseScreenshot.Core\DualSenseScreenshot.Core.csproj" />
+    <EmbeddedResource Include="app.ico" LogicalName="DualSenseScreenshot.app.ico" />
+    <EmbeddedResource Include="app.png" LogicalName="DualSenseScreenshot.app.png" />
+  </ItemGroup>
+</Project>

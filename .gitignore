@@ -1,0 +1,13 @@
+# Build output
+bin/
+obj/
+dist/
+artifacts/
+
+# IDE and user files
+.vs/
+*.user
+*.suo
+
+# Local harness metadata
+.dsh-scope.json
